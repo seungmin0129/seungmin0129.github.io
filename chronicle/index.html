@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHRONICLE STAGE 27 초대장</title>
+<meta name="description" content="청강문화산업대 게임컨텐츠스쿨 제27회 졸업작품 전시회 · 11.25(수)~27(금) · 판교 네오위즈 1층 아트홀">
+
+<!-- 카카오톡·SNS 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seungmin0129.github.io/chronicle/">
+<meta property="og:title" content="CHRONICLE STAGE 27 · 졸업작품 전시회에 초대합니다">
+<meta property="og:description" content="11.25(수)~27(금) · 판교 네오위즈 1층 아트홀 · 참석 여부를 알려주세요">
+<meta property="og:image" content="https://seungmin0129.github.io/chronicle/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+  :root{--bg:#131317;--fg:#ecebe6;--mute:#9aa3a6;--orange:#e8722a;--line:#2a3a40}
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{background:var(--bg);color:var(--fg);font-family:"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;
+    background-image:radial-gradient(var(--line) 1px,transparent 1.2px);background-size:14px 14px}
+  .card{max-width:420px;width:100%}
+  img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+  p{color:var(--mute);font-size:14px;line-height:1.7;margin:18px 0}
+  a.btn{display:block;background:var(--orange);color:#1a0f08;font-weight:700;text-decoration:none;padding:14px;font-size:16px}
+  a.btn:focus-visible{outline:2px solid #f3c12b;outline-offset:3px}
+</style>
+</head>
+<body>
+  <div class="card">
+    <img src="og.jpg" alt="CHRONICLE STAGE 27 졸업작품 전시회">
+    <p id="msg">초대장을 여는 중이에요…<br>위에 구글 안내 문구가 떠도 그대로 보시면 돼요.</p>
+    <a class="btn" id="go" href="#">초대장 열기</a>
+  </div>
+<script>
+  // Apps Script 웹 앱 URL(/exec로 끝나는 주소)을 여기에 넣으세요.
+  var INVITE_URL = 'https://script.google.com/macros/s/AKfycbx2tg4S7ALQ-RyynPJIA3VGFl4I9SwXw_sVBFposPInM2MwXu7lv3Gj0C75Kw0uVIiMNA/exec';
+  var ready = /^https:\/\/script\.google\.com\/.+\/exec$/.test(INVITE_URL);
+  var go = document.getElementById('go');
+  if (ready) {
+    go.href = INVITE_URL;
+    setTimeout(function(){ location.replace(INVITE_URL); }, 900);
+  } else {
+    document.getElementById('msg').textContent = '초대장을 준비하고 있어요. 조금 뒤에 다시 열어주세요.';
+    go.style.display = 'none';
+  }
+</script>
+</body>
+</html>
